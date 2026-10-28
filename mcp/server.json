@@ -18,7 +18,7 @@
       "environmentVariables": [
         {
           "name": "PSYCHOSYNTH_API_URL",
-          "description": "Base URL of the Psychosynth API deployment (e.g. https://your-app.vercel.app). Defaults to http://localhost:3000 for local development.",
+          "description": "Base URL of the Psychosynth API deployment. Defaults to the live instance at https://data.svemir.chat.",
           "isRequired": false,
           "isSecret": false
         },

@@ -9,6 +9,20 @@ deterministic preview, get an x402 price quote, and run a paid query. Discovery
 tools are free and need no wallet; paid queries settle in USDC on Base using a
 wallet **you** configure.
 
+## Live instance
+
+A public instance runs at **https://data.svemir.chat**:
+
+- Sales page with the full catalog and prices: `https://data.svemir.chat/`
+- Health: `https://data.svemir.chat/api/health`
+- Agent discovery: `https://data.svemir.chat/api/v1/discovery`
+- Free deterministic previews: `https://data.svemir.chat/api/v1/preview/<slug>`
+
+Pricing: **0.01 USDC per query** (paid via x402, settled by the seller — no gas
+on your side) or **19 USDC for a 5,000-record bulk pack**. Settlement in USDC
+on Base. Without `BUYER_PRIVATE_KEY` you still get the catalog, previews, and
+quotes for free.
+
 ## Tools
 
 | Tool | Cost | Description |
@@ -31,7 +45,7 @@ The server is distributed on npm and run with `npx`. Add it to your MCP client.
       "command": "npx",
       "args": ["-y", "psychosynth-mcp"],
       "env": {
-        "PSYCHOSYNTH_API_URL": "https://your-deployment.example.com",
+        "PSYCHOSYNTH_API_URL": "https://data.svemir.chat",
         "BUYER_PRIVATE_KEY": "0xYOUR_BASE_WALLET_KEY"
       }
     }
@@ -43,7 +57,7 @@ The server is distributed on npm and run with `npx`. Add it to your MCP client.
 
 | Variable | Required | Purpose |
 | --- | --- | --- |
-| `PSYCHOSYNTH_API_URL` | no | Base URL of the Psychosynth deployment. Defaults to `http://localhost:3000`. |
+| `PSYCHOSYNTH_API_URL` | no | Base URL of the Psychosynth deployment. Defaults to `https://data.svemir.chat` (the live instance). |
 | `BUYER_PRIVATE_KEY` | no | Base (EVM) wallet key used to pay for queries. **Omit to use only the free tools.** |
 | `BASE_RPC_URL` | no | Custom Base RPC. Defaults to `https://mainnet.base.org`. |
 

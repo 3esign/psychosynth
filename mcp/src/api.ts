@@ -3,7 +3,7 @@
 
 import { readBodySafe } from './util.js';
 
-export const API_BASE = (process.env.PSYCHOSYNTH_API_URL || 'https://psychosynth.vercel.app').replace(/\/+$/, '');
+export const API_BASE = (process.env.PSYCHOSYNTH_API_URL || 'https://data.svemir.chat').replace(/\/+$/, '');
 
 export interface ApiResult {
   status: number;

@@ -101,7 +101,7 @@ absolute path to the built server on your machine:
       "command": "node",
       "args": ["/absolute/path/to/psychosynth/mcp/dist/index.js"],
       "env": {
-        "PSYCHOSYNTH_API_URL": "https://psychosynth.vercel.app",
+        "PSYCHOSYNTH_API_URL": "https://data.svemir.chat",
         "BUYER_PRIVATE_KEY": "0xYourBuyerWalletPrivateKey",
         "BASE_RPC_URL": "https://mainnet.base.org"
       }
